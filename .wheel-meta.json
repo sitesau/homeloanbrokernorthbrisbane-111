@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1067,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-111",
+  "project": "mortgage-broker-north-brisbane-investment-7705aca641ce03670e8d1",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-154",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane investment",
+  "intended_url": "http://mortgage-broker-north-brisbane-investment-7705aca641ce03670e8d1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "c2ea8fde5e5eb992",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-154/",
+      "anchor": "https://sitesau.github.io/homeloanbrokernorthbrisbane-154/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
